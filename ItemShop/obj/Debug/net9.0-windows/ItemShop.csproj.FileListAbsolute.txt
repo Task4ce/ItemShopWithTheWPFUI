@@ -1,0 +1,23 @@
+H:\Test\JVAufgabe\ItemShop\ItemShop\bin\Debug\net9.0-windows\ItemShop.exe
+H:\Test\JVAufgabe\ItemShop\ItemShop\bin\Debug\net9.0-windows\ItemShop.deps.json
+H:\Test\JVAufgabe\ItemShop\ItemShop\bin\Debug\net9.0-windows\ItemShop.runtimeconfig.json
+H:\Test\JVAufgabe\ItemShop\ItemShop\bin\Debug\net9.0-windows\ItemShop.dll
+H:\Test\JVAufgabe\ItemShop\ItemShop\bin\Debug\net9.0-windows\ItemShop.pdb
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\MainWindow.g.cs
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\App.g.cs
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\ItemShop_MarkupCompile.cache
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\ItemShop_MarkupCompile.lref
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\MainWindow.baml
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\ItemShop.g.resources
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\ItemShop.GeneratedMSBuildEditorConfig.editorconfig
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\ItemShop.AssemblyInfoInputs.cache
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\ItemShop.AssemblyInfo.cs
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\ItemShop.csproj.CoreCompileInputs.cache
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\ItemShop.dll
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\refint\ItemShop.dll
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\ItemShop.pdb
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\ItemShop.genruntimeconfig.cache
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\ref\ItemShop.dll
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\View\User Controll\MenuBar.g.cs
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\GeneratedInternalTypeHelper.g.cs
+H:\Test\JVAufgabe\ItemShop\ItemShop\obj\Debug\net9.0-windows\View\User Controll\MenuBar.baml
